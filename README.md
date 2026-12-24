@@ -1,68 +1,27 @@
-Youtube link if you want to see the code workings =https://youtu.be/3f7_KANOzkY
+<img src="docs/banner.png" alt="Health Information Bot: Symptoms and home care for common conditions." width="100%">
 
-Participated for: AI-Powered Virtual Health Assistant
-problem statement: Challenge Description: In remote areas, patients face challenges accessing healthcare due to geographical limitations and lack of medical personnel. There is a need for an AI-powered virtual health assistant capable of providing preliminary consultations, answering health-related queries, and guiding patients on when to seek further medical assistance. This solution will help bridge the healthcare gap for underserved populations. Users: Patients in remote areas needing medical advice, healthcare providers managing large caseloads, and administrators seeking to improve access to healthcare services. Expected Outcomes: An AI assistant that can provide accurate, basic medical advice, reduce patient dependency on in-person visits, and offer data-driven insights to healthcare providers about patient needs. Potential Impact: Improved healthcare access for remote populations, reduced burden on healthcare providers, and scalable solutions that can be adapted for various regions and medical needs
+Built for the **AI Code the Future** hackathon in 2024, on the challenge of a virtual health assistant for people in remote areas.
 
+**[Watch the demo on YouTube](https://youtu.be/3f7_KANOzkY)**
 
+## What it does
 
-Medical Chatbot
-Overview:
-The Medical Chatbot is a simple application designed to provide users with information about various diseases, their symptoms, remedies, and preferred medications. This chatbot uses a Gradio interface for easy interaction and provides a downloadable CSV file with the user's query details.
+Mention a common condition, such as flu, asthma or migraine, and it shows typical symptoms, home care and commonly used medicines. You can download the answer as a CSV file. It finds conditions by matching keywords against a built-in list, so it doesn't diagnose.
 
-Features:
-Disease Information: Users can inquire about common diseases.
-Symptoms & Remedies: The chatbot provides symptoms and suggested remedies for various conditions.
-Preferred Medications: Users can also receive information on medications associated with specific diseases.
-CSV Download: After each query, users can download a CSV file containing the date of the inquiry, the disease queried, symptoms, remedies, and medications.
-Technologies Used
-Python: The core programming language for the chatbot.
-Gradio: A library for building user interfaces for machine learning models.
-Pandas: Used for data manipulation and to create the CSV file.
-Regular Expressions: To match user queries with disease names.
-Installation:
-Clone this repository to your local machine:
+**Built with:** Python, Gradio, pandas
 
-bash
-Copy code
-git clone <repository-url>
-cd medical-chatbot
-Install the required Python libraries:
+## Run it
 
-bash
-Copy code
+```bash
+git clone https://github.com/saugnik/AI_code_the-future.git
+cd AI_code_the-future
 pip install gradio pandas
-Usage
-Run the chatbot script:
+python Medical_chatbot.py
+```
 
-bash
-Copy code
-python medical_chatbot.py
-Open your web browser and go to http://localhost:7860 to interact with the chatbot.
+> This is a student project and not medical advice. Ask a doctor or pharmacist before taking any medicine.
 
-Type your query in the input box (e.g., "What are the symptoms of flu?") and press Enter.
 
-Review the chatbot's response, which includes symptoms, remedies, and preferred medications.
+---
 
-Download the CSV file for your records.
-
-Example Queries
-"What are the symptoms of fever?"
-"Tell me about cough remedies."
-"What medications are available for flu?"
-Additional Diseases Included for now will add if needed:
-Flu
-Fever
-Cough
-Chickenpox
-Diabetes
-Hypertension
-Asthma
-Allergies
-Heart Disease
-Cold
-Migraine
-Anxiety
-Depression
-Notes
-This chatbot is not a substitute for professional medical advice. Always consult a healthcare professional for serious health concerns.
-The responses provided by the chatbot are based on predefined data and should be used for informational purposes only.
+Built by [Saugnik Aich](https://github.com/saugnik) · [LinkedIn](https://www.linkedin.com/in/saugnik-aich-8a4323281/)
